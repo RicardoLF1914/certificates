@@ -137,5 +137,23 @@
     "date": "2023-03",
     "hours": 40,
     "file": "assets/certificates/2023-curso-em-video-python-mundo-1.pdf"
+  },
+  {
+    "id": "fisk-english-course",
+    "title": "Fisk English Course",
+    "type": "Formação",
+    "issuer": "Fisk",
+    "category": "Idiomas",
+    "date": "2019-11",
+    "file": "assets/certificates/2019-fisk-english-course.pdf"
+  },
+  {
+    "id": "mj-capacitacoes-power-bi",
+    "title": "Power BI",
+    "issuer": "MJ Capacitações",
+    "category": "Dados",
+    "date": "2025-10",
+    "hours": 30,
+    "file": "assets/certificates/2025-mj-capacitacoes-power-bi.pdf"
   }
 ]
